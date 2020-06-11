@@ -1,4 +1,8 @@
-# avifyuv -v -m drift
+# RGB -> YUV -> RGB Codepoint Drift
+
+This shows the output of avifyuv, whose drift mode brute forces every possible RGB value for each combination of (RGB bit depth [8,10,12], YUV bit depth [8,10,12], matrixCoefficients[0,1,9]). It then tallies all possible values by the amount of drift in the tree below. A drift of 1 means the most any single channel was different from the source was 1 codepoint, and a drift of 0 means the roundtrip conversion was lossless.
+
+## avifyuv -v -m drift
 
     avif version: 0.7.3
     [ 256/ 256] RGB depth: 8, YUV depth: 8, matrixCoeffs: 1
