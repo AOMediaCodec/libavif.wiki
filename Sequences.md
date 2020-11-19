@@ -1,6 +1,6 @@
 # AVIF Sequences
 
-## Using ffmpeg's `yuv4mpegpipe`
+## Using ffmpeg
 
 **Note**: Please read the "Other Settings" at the end for reminders on important other settings.
 
