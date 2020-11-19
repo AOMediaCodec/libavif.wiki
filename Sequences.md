@@ -15,7 +15,10 @@ The dimensions, YUV format, and range should all be automatically detected and h
 
     ffmpeg -i src.mp4 -vf "scale=480:270, format=yuv444p10" -f yuv4mpegpipe -strict -1 - | avifenc --stdin --fps 30 dst.avif
 
-This can also be done as a two-step process if you want to avoid using a pipe. Simply remove `-f yuv4mpegpipe` and output to a `.y4m` file instead, and then supply that `.y4m` file instead of `--stdin` on the `avifenc` commandline.
+This can also be done as a two-step process if you want to avoid using a pipe. Simply remove `-f yuv4mpegpipe` and output to a `.y4m` file instead, and then supply that `.y4m` file instead of `--stdin` on the `avifenc` commandline:
+
+    ffmpeg -i src.mp4 -strict -1 tmp.y4m
+    avifenc --fps 30 tmp.y4m dst.avif
 
 ### Setting CICP
 
