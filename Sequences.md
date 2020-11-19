@@ -2,19 +2,18 @@
 
 ## Using ffmpeg's `yuv4mpegpipe`
 
-**Note**: Please read the *whole page*, including "Other Settings" at the end.
+**Note**: Please read the "Other Settings" at the end for reminders on important other settings.
 
 This is the base form:
 
-    ffmpeg -i src.mp4 -f yuv4mpegpipe -strict -1 - | avifenc --stdin dst.avif
+    ffmpeg -i src.mp4 -f yuv4mpegpipe -strict -1 - | avifenc --stdin --fps 30 dst.avif
 
-`-strict -1` allows for 10bpc and 12bpc YUV formats to be used with y4m/yuv4mpegpipe. If you're working entirely with 8bpc data, you can probably omit it.
+* `-strict -1` allows for 10bpc and 12bpc YUV formats to be used with y4m/yuv4mpegpipe. If you're working entirely with 8bpc data, you can probably omit it.
+* Set `--fps` to match the source material, of course.
 
 The dimensions, YUV format, and range should all be automatically detected and honored by `avifenc`, so any changes you want to make to those should happen with a video filter, such as:
 
     ffmpeg -i src.mp4 -vf "scale=480:270, format=yuv444p10" -f yuv4mpegpipe -strict -1 - | avifenc --stdin --fps 30 dst.avif
-
-(Set `--fps` to match the source material, of course.)
 
 This can also be done as a two-step process if you want to avoid using a pipe. Simply remove `-f yuv4mpegpipe` and output to a `.y4m` file instead, and then supply that `.y4m` file instead of `--stdin` on the `avifenc` commandline.
 
