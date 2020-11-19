@@ -28,7 +28,7 @@ Care should be taken to ensure that CICP (known in ffmpeg as `color_primaries`, 
 
     Stream #0:0(und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67), 3840x2160, 39376 kb/s, 26.93 fps, 29.97 tbr, 600 tbn, 600 tbc (default)
 
-The key part here for CICP is this piece: `bt2020nc/bt2020/arib-std-b67`. ffmpeg orders CICP differently than `avifenc` does (`avifenc` orders in nclx box order), so the ffmpeg is saying here that `CP=bt2020(9)`, `TF=arib-std-b67(18)` (HLG), and `MC=bt2020nc(9)`. Adding onto our previous examples, that would look like this:
+The key part here for CICP is this piece: `bt2020nc/bt2020/arib-std-b67`. ffmpeg orders CICP differently than `avifenc` does (`avifenc` orders in nclx box order), so ffmpeg is saying here that `CP=bt2020(9)`, `TF=arib-std-b67(18)` (HLG), and `MC=bt2020nc(9)`. Adding onto our previous examples, that would look like this:
 
     ffmpeg -i IMG.MOV -f yuv4mpegpipe -strict -1 - | avifenc --stdin --cicp 9/18/9 --fps 30 dst.avif
 
