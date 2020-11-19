@@ -20,6 +20,8 @@ This can also be done as a two-step process if you want to avoid using a pipe. S
     ffmpeg -i src.mp4 -strict -1 tmp.y4m
     avifenc --fps 30 tmp.y4m dst.avif
 
+This can be helpful in debugging issues as well, as video players like VLC are happy to play `.y4m` files directly.
+
 ### Setting CICP
 
 Care should be taken to ensure that CICP (known in ffmpeg as `color_primaries`, `color_trc`, and `colorspace`) match in the resultant AVIF. This is currently not automatic, but using `ffprobe` to discover which values are used and matching them to proper CICP values will ultimately only require a minor tweak to the final commandline. For example, the most recent *iPhone 12 Pro Max* appears to store their HDR videos in BT.2020 HLG, with BT.2020 matrix coefficients. Running `ffprobe` on the MOV file produces a line similar to this:
