@@ -22,7 +22,7 @@ For the remainder of this document:
 
     yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67)
 
-The `bt2020nc/bt2020/arib-std-b67` portion here are simply the 3 CICP values, where `CP=bt2020(9)`, `TF=arib-std-b67(18)` (HLG), and `MC=bt2020nc(9)`. This would map to `9/18/9` (in MC/TC/CP order).
+The `bt2020nc/bt2020/arib-std-b67` portion here are simply the 3 CICP values, where `CP=bt2020(9)`, `TF=arib-std-b67(18)` (HLG), and `MC=bt2020nc(9)`. This would map to `9/18/9` (in CP/TC/MC order).
 
 ## Matrix Coefficients (MC), aka _RGB - There And Back Again_
 
