@@ -6,7 +6,7 @@ These two commits are useful for an example of what a release (and its immediate
 
 Checklist:
 
-* Come up with a new version number! For the purposes of this checklist, I'll use `6.7.8`.
+* Come up with a new version number! For the purposes of this checklist, I'll use `6.7.7` as the old version, and `6.7.8` as the new one.
 * Update the CHANGELOG
   * At the top of [CHANGELOG](https://github.com/AOMediaCodec/libavif/blob/master/CHANGELOG.md), there is an `Unreleased` link which is a shortcut to GitHub's list of every commit since the previous release. Use this to audit the current Unreleased CHANGELOG's list of Added/Changed/Removed and update it accordingly.
   * Add a new header just below the `Unreleased` line which will be for the new version. It should look like `## [6.7.8] - 2021-09-22`
@@ -21,3 +21,4 @@ Checklist:
 * Create a tag for this release: `git tag -a v6.7.8 -m v6.7.8`
 * Push the new tag: `git push origin v6.7.8`
 * Update `avif.h` one more time, setting `AVIF_VERSION_DEVEL` back to `1`. Commit to master and push.
+* Verify that [the Releases page](https://github.com/AOMediaCodec/libavif/releases) is automatically updated by CI at some point in the next hour or two.
