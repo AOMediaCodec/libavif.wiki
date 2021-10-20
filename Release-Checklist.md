@@ -1,8 +1,8 @@
 This is just a helpful checklist on making a new libavif release. It is intended to be updated if/when release practices change.
 
 These two commits are useful for an example of what a release (and its immediate subsequent commit) looks like:
-* [v0.9.2 Commit](https://github.com/AOMediaCodec/libavif/commit/45d58a5160ba2c33f5b341f3ba4b8ffe82928f87)
-* [Commit immediately following v0.9.2](https://github.com/AOMediaCodec/libavif/commit/791ab3f6d9e84731d71b2f1628fafbc82a7a0e22)
+* [v0.9.3 Commit](https://github.com/AOMediaCodec/libavif/commit/ac76fe0d16a255bccefff5bdfddd865742176d85)
+* [Commit immediately following v0.9.3](https://github.com/AOMediaCodec/libavif/commit/9d8f9f9eb24fcea36113c946fa72f9f92aa7b317)
 
 Checklist:
 
