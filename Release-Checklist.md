@@ -16,9 +16,9 @@ Checklist:
   * Bump the SOVERSION (`LIBRARY_VERSION_*`), following the documentation above it. SOVERSION's values are not intended to correspond with libavif's version, but simply be incremented correctly as library compatibility changes.
 * Update the version in `avif.h`
   * Set `AVIF_VERSION_*` values to correspond to your new version's values, and be sure to set `AVIF_VERSION_DEVEL` to `0`.
-* Commit all of this to the `master` branch. Typically the commit message is the name of the new release, such as: `git commit -a -m v6.7.8`
-* Push master: `git push`
+* Commit all of this to the `main` branch. Typically the commit message is the name of the new release, such as: `git commit -a -m v6.7.8`
+* Push main: `git push`
 * Create a tag for this release: `git tag -a v6.7.8 -m v6.7.8`
 * Push the new tag: `git push origin v6.7.8`
-* Update `avif.h` one more time, setting `AVIF_VERSION_DEVEL` back to `1`. Commit to master and push.
+* Update `avif.h` one more time, setting `AVIF_VERSION_DEVEL` back to `1`. Commit to main and push.
 * Verify that [the Releases page](https://github.com/AOMediaCodec/libavif/releases) is automatically updated by CI at some point in the next hour or two.
