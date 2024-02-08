@@ -39,9 +39,15 @@ This is a helpful checklist on making a new libavif release.
 * Send a Pull Request with all these changes. Typically the commit message is the name of the new release, such as: `git commit -a -m v6.7.8`
 * Immediately update `avif.h` one more time, setting `AVIF_VERSION_DEVEL` back to `1`. This can be done in another Pull Request.  
   Alternatively this can be done as a second commit in the previous Pull Request, but "Rebase and merge" MUST be used instead of "Squash and merge".
-* Publish a new tag and a new release on [GitHub](https://github.com/AOMediaCodec/libavif/releases/new):
-  * Choose a tag > `v6.7.8` > Create new tag on publish
-  * Target > Recent Commits > `v6.7.8`
+* Create and push a tag for this release:
+  ```sh
+  git clone https://github.com/AOMediaCodec/libavif.git libavif_tag
+  cd libavif_tag
+  git tag v6.7.8 <v6.7.8 commit> -a -m v6.7.8
+  git push origin tag v6.7.8
+  ```
+* Publish a new release on [GitHub](https://github.com/AOMediaCodec/libavif/releases/new):
+  * Choose a tag > `v6.7.8`
   * Title: `v6.7.8`
   * Description: Copy the relevant CHANGELOG block ("Added"/"Changed" sections)
   * Click on "Publish release"
