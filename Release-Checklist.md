@@ -78,3 +78,4 @@ This section contains useful examples of what a release looks like.
 * [Reenable AVIF_VERSION_DEVEL on the v1.0.x branch](https://github.com/AOMediaCodec/libavif/pull/1849) (on the `v1.0.x` branch)
 * [Update the version to 1.0.3 (devel flag on)](https://github.com/AOMediaCodec/libavif/pull/1850) (on the `main` branch)
 * [Release](https://github.com/AOMediaCodec/libavif/releases/tag/v1.0.3)
+* [av1-discuss](https://groups.google.com/a/aomedia.org/g/av1-discuss/c/NamXNZ1812w) and [AOM STF](https://groups.aomedia.org/g/WG-Storage-and-Transport/topic/avif_libavif_v1_0_3_release/102979322) announcements
