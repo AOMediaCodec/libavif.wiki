@@ -15,11 +15,11 @@ This is a helpful checklist on making a new libavif release.
   git log --oneline v6.7.x ^v6.7.7
   ```
 * Run the test suite (`ctest`) in `Release`, `Debug` (with assertions enabled) and sanitized builds. All tests must pass.
-* For a minor or patch release, check there is no API change:
+* For a minor or patch release, check there is no incompatible API change:
   ```sh
   git diff v6.7.7 -- include/avif/avif.h
   ```
-* For a minor or patch release, check there is no ABI change (`abidiff` is part of `abigail-tools`):
+* For a minor or patch release, check there is no incompatible ABI change (`abidiff` is part of `abigail-tools`):
   ```sh
   for TAG in v6.7.7 v6.7.x; do \
     git clone -b ${TAG} --depth 1 https://github.com/AOMediaCodec/libavif.git libavif_${TAG} && \
