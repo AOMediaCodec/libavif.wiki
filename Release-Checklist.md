@@ -58,6 +58,8 @@ This is a helpful checklist on making a new libavif release.
 
 This section contains useful examples of what a release looks like.
 
+**TODO:** Replace the second example with `v1.1.0` when it is released. `v0.9.3` is not a minor release.
+
 ### Major release from the main branch
 
 `v1.0.0`:
