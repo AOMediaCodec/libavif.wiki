@@ -71,7 +71,7 @@ This section contains useful examples of what a release looks like.
 * [v0.9.3 commit](https://github.com/AOMediaCodec/libavif/commit/ac76fe0d16a255bccefff5bdfddd865742176d85) (on the `main` branch)
 * [Commit immediately following v0.9.3](https://github.com/AOMediaCodec/libavif/commit/9d8f9f9eb24fcea36113c946fa72f9f92aa7b317) (on the `main` branch)
 
-### Minor release from a release branch
+### Patch release from a release branch
 
 `v1.0.3`:
 * [v1.0.3](https://github.com/AOMediaCodec/libavif/pull/1841) (on the `v1.0.x` branch)
