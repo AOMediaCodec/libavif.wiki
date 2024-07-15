@@ -58,8 +58,6 @@ This is a helpful checklist on making a new libavif release.
 
 This section contains useful examples of what a release looks like.
 
-**TODO:** Replace the second example with `v1.1.0` when it is released. `v0.9.3` is not a minor release.
-
 ### Major release from the main branch
 
 `v1.0.0`:
@@ -69,9 +67,9 @@ This section contains useful examples of what a release looks like.
 
 ### Minor release from the main branch
 
-`v0.9.3`:
-* [v0.9.3 commit](https://github.com/AOMediaCodec/libavif/commit/ac76fe0d16a255bccefff5bdfddd865742176d85) (on the `main` branch)
-* [Commit immediately following v0.9.3](https://github.com/AOMediaCodec/libavif/commit/9d8f9f9eb24fcea36113c946fa72f9f92aa7b317) (on the `main` branch)
+`v1.1.0`:
+* [v1.1.0 commit](https://github.com/AOMediaCodec/libavif/commit/183485b155ff8e56501753d0f73b6c58bb170a24) (on the `main` branch)
+* [Commit immediately following v1.1.0](https://github.com/AOMediaCodec/libavif/commit/ffae925a8b0a0e9c84c322893c88a79bfb1b2680) (on the `main` branch)
 
 ### Patch release from a release branch
 
