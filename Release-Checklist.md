@@ -48,8 +48,10 @@ This is a helpful checklist on making a new libavif release.
   ```
 * Publish a new release on [GitHub](https://github.com/AOMediaCodec/libavif/releases/new):
   * Choose a tag > `v6.7.8`
-  * Title: `v6.7.8`
-  * Description: Copy the relevant CHANGELOG block ("Added"/"Changed" sections)
+  * Release title: `v6.7.8`
+  * Describe this release: Copy the relevant CHANGELOG block ("Added"/"Changed" sections)
+  * Check the box "Set as the latest release" if this is the latest release
+  * Check the box "Create a discussion for this release"
   * Click on "Publish release"
 * Some binary artifacts should be added by the CI to the release after some time. Make sure they exist and work.
 * Announce the new release, for example on the av1-discuss@aomedia.org and WG-Storage-and-Transport@groups.aomedia.org mailing lists.
