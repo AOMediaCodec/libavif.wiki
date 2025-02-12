@@ -19,6 +19,10 @@ This is a helpful checklist on making a new libavif release.
   ```sh
   git diff v6.7.7 -- include/avif/avif.h
   ```
+  If new members were added to an extensible struct, add the following comment to the end of the struct:
+  ```
+   // Version 6.7.8 ends here. Add any new members after this line.
+  ```
 * For a minor or patch release, check there is no incompatible ABI change (`abidiff` is part of `abigail-tools`):
   ```sh
   for TAG in v1.1.1 main; do \
