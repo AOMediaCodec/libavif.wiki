@@ -25,12 +25,12 @@ This is a helpful checklist on making a new libavif release.
   ```
 * For a minor or patch release, check there is no incompatible ABI change (`abidiff` is part of `abigail-tools`):
   ```sh
-  for TAG in v1.1.1 main; do \
+  for TAG in v6.7.7 v6.7.x; do \
     git clone -b ${TAG} --depth 1 https://github.com/AOMediaCodec/libavif.git libavif_${TAG} && \
     cmake -S libavif_${TAG} -B libavif_${TAG}/build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DAVIF_LIBYUV=OFF && \
     cmake --build libavif_${TAG}/build --parallel \
   ; done && \
-  abidiff libavif_v1.1.1/build/libavif.so libavif_main/build/libavif.so
+  abidiff libavif_v6.7.7/build/libavif.so libavif_v6.7.x/build/libavif.so
   ```
 * Update the CHANGELOG
   * Add a new header for the new version. It should look like `## [6.7.8] - 2021-09-22`
