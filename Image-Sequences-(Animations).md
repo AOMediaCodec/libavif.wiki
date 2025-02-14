@@ -1,6 +1,8 @@
-# AVIF Sequences
+# AVIF Image Sequences
 
-## Using ffmpeg
+AVIF Image Sequences are AVIF files containing typically short silent videos, similar to gif animations but with much higher quality and lower file size.
+
+## Converting a video to AVIF using ffmpeg
 
 **Note**: Please read the "Other Settings" at the end for reminders on important other settings.
 
@@ -40,6 +42,8 @@ This would create a BT.2020 HLG AVIF (from the BT.2020 HLG `.MOV`) without doing
   * `--jobs`
   * `--codec`
   * `--speed`
-  * `--min`
-  * `--max`
-* Using `-ss` and `-t` on the `ffmpeg` commandline will allow you to trim a small part from the original file.
+  * `-q`
+
+  See also `avifenc --help`
+
+* Using `-ss <start>` and `-t <duration>` on the `ffmpeg` commandline will allow you to trim a small part from the original file.
