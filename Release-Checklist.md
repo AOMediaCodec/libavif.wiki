@@ -15,6 +15,7 @@ This is a helpful checklist on making a new libavif release.
   git log --oneline v6.7.x ^v6.7.7
   ```
 * Run the test suite (`ctest`) in `Release`, `Debug` (with assertions enabled) and sanitized builds. All tests must pass.
+* Make sure the GitHub workflows for generating binary artifacts upon release work ([example PR](https://github.com/AOMediaCodec/libavif/pull/2646)).
 * For a minor or patch release, check there is no incompatible API change:
   ```sh
   git diff v6.7.7 -- include/avif/avif.h
