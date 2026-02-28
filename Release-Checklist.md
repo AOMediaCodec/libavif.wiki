@@ -18,7 +18,7 @@ This is a helpful checklist on making a new libavif release.
 * Make sure the GitHub workflows for generating binary artifacts upon release work ([example PR](https://github.com/AOMediaCodec/libavif/pull/2792)).
 * For a minor or patch release, check there is no incompatible API change:
   ```sh
-  git diff v6.7.7 -- include/avif/avif.h
+  git diff v6.7.7 -- include/avif/avif.h include/avif/avif_cxx.h
   ```
   If new members were added to an extensible struct, add the following comment to the end of the struct:
   ```
