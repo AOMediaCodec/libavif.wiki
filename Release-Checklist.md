@@ -59,7 +59,7 @@ This is a helpful checklist on making a new libavif release.
   * Check the box "Create a discussion for this release"
   * Click on "Publish release"
 * Some binary artifacts should be added by the CI to the release after some time. Make sure they exist and work.
-* Announce the new release, for example on the av1-discuss@aomedia.org and WG-Storage-and-Transport@groups.aomedia.org mailing lists.
+* Announce the new release, for example on the av1-discuss@aomedia.org, WG-Storage-and-Transport@groups.aomedia.org, and WG-SW-IMPLEMENTATION@groups.aomedia.org mailing lists.
 
 ## Examples
 
